@@ -1,0 +1,106 @@
+* {
+    list-style-type: none;
+    color: gray;
+}
+
+/* CSS referênte ao Header do site */
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    height: 70px;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav {
+    height: 70px;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav ul {
+    gap: 50px;
+    display: flex;
+}
+
+
+/* CSS: Section apresentação */
+section {
+    height: 400px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.apresentacao {
+    height: 360px;
+    width: 36%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box-texto {
+    height: 100px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.box-texto p {
+    margin:0;
+}
+
+.box-texto h3 {
+    margin: 0;
+    width: 100%;
+    font-size: 41px;
+    font-weight: bold;
+}
+
+.box-botao {
+    height: 100px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+}
+
+.box-botao button {
+    background-color: rgb(15, 18, 42);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 9px;
+    padding: 10px;
+}
+
+.box-redes {
+    height: 100px;
+    width: 80%;
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.box-redes img {
+    width: 30px;
+}
+
+.imagem-apresentacao {
+    height: 360px;
+    width: 40%;
+    display: flex;
+}
+
